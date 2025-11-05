@@ -1,0 +1,10 @@
+# 1. DEPENDÊNCIAS (CRÍTICO)
+node_modules/
+
+# 2. ARQUIVOS DE AMBIENTE E BLOQUEIO
+.env
+package-lock.json
+
+# 3. ARQUIVOS DE LOGS E DEBUG
+*.log
+npm-debug.log*
